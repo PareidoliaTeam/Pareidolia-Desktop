@@ -40,5 +40,8 @@
     "electron-squirrel-startup": "^1.0.1",
     "express": "^5.2.1",
     "python-shell": "^5.0.0"
+  },
+  "allowScripts": {
+    "electron@40.0.0": true
   }
 }
